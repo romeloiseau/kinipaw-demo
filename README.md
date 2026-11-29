@@ -6,8 +6,10 @@ Version web de démonstration de kinipaw, l'application qui regroupe les service
 
 - Les prestataires, rendez-vous et messages de démonstration sont fictifs ; aucun paiement n'est fait.
 - Compte de démonstration (fictif) : `marie.dupont@exemple.ca` / `kinipaw2026!`.
-- Espaces pro de démonstration (fictifs, même mot de passe) : `julie.lefebvre@exemple.ca` (pet sitter) et
-  `clinique.plateau@exemple.ca` (Clinique du Plateau, vétérinaire).
+- Espaces pro de démonstration (fictifs, même mot de passe) : `julie.lefebvre@exemple.ca` (pet sitter),
+  `clinique.plateau@exemple.ca` (vétérinaire), `salon.poildoux@exemple.ca` (toiletteur),
+  `education.canine@exemple.ca` (éducateur), `animalerie.plateau@exemple.ca` (boutique) et
+  `elevage.dumont@exemple.ca` (éleveur).
 - Les comptes créés ici (propriétaire, pet sitter, entreprise) sont de **vrais comptes**, enregistrés de façon
   sécurisée dans la base de données de kinipaw (Supabase, au Canada).
 - Ce dépôt ne contient que le site déjà construit ; le code source est dans un dépôt privé.
