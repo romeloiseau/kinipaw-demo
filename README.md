@@ -6,8 +6,10 @@ Version web de démonstration de kinipaw, l'application qui regroupe les service
 
 - Les prestataires, rendez-vous et messages de démonstration sont fictifs ; aucun paiement n'est fait.
 - Compte de démonstration (fictif) : `marie.dupont@exemple.ca` / `kinipaw2026!`.
+- Espaces pro de démonstration (fictifs, même mot de passe) : `julie.lefebvre@exemple.ca` (pet sitter) et
+  `clinique.plateau@exemple.ca` (Clinique du Plateau, vétérinaire).
 - Les comptes créés ici (propriétaire, pet sitter, entreprise) sont de **vrais comptes**, enregistrés de façon
   sécurisée dans la base de données de kinipaw (Supabase, au Canada).
 - Ce dépôt ne contient que le site déjà construit ; le code source est dans un dépôt privé.
-- Design : « Redesign D » — fond crème, six couleurs vives, Bricolage Grotesque et DM Sans, surfaces posées
-  par une ombre douce. La planche complète du système est à l'adresse `/design-system`.
+- Design : design system Kinipaw — fond brume menthe et aurore teal, accents par service, Kini le compagnon IA,
+  Bricolage Grotesque et DM Sans. La planche complète du système est à l'adresse `/design-system`.
