@@ -10,6 +10,8 @@ Version web de démonstration de kinipaw, l'application qui regroupe les service
   `clinique.plateau@exemple.ca` (vétérinaire), `salon.poildoux@exemple.ca` (toiletteur),
   `education.canine@exemple.ca` (éducateur), `animalerie.plateau@exemple.ca` (boutique) et
   `elevage.dumont@exemple.ca` (éleveur).
+- Ces comptes de démonstration n'existent que dans la démo, sur l'appareil : leur mot de passe est public et ne
+  protège rien. Il n'ouvre aucun vrai compte ; ne le reprenez pas pour un compte à vous.
 - Les comptes créés ici (propriétaire, pet sitter, entreprise) sont de **vrais comptes**, enregistrés de façon
   sécurisée dans la base de données de kinipaw (Supabase, au Canada).
 - Ce dépôt ne contient que le site déjà construit ; le code source est dans un dépôt privé.
