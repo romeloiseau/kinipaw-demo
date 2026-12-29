@@ -4,6 +4,36 @@
     <meta charset="utf-8" />
     <meta httpEquiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <!-- Mise à jour de l'app : chaque version publiée remplace les fichiers d'écran de la précédente. Un navigateur qui a
+         gardé l'ancienne page demande alors un fichier disparu, et l'écran devient blanc. On relit la page à la source et on
+         recharge, une seule fois par minute pour ne jamais tourner en boucle. Hors ligne, on ne recharge pas. -->
+    <script id="kinipaw-maj">
+      (function () {
+        var CLE = 'kinipaw.rechargement';
+        window.addEventListener(
+          'error',
+          function (e) {
+            var s = e.target;
+            if (!s || s.tagName !== 'SCRIPT' || String(s.src).indexOf('/_expo/static/') < 0) return;
+            try {
+              if (Date.now() - Number(sessionStorage.getItem(CLE) || 0) < 60000) return;
+              sessionStorage.setItem(CLE, String(Date.now()));
+            } catch (_) {
+              return;
+            }
+            fetch(location.href, { cache: 'reload' }).then(
+              function () {
+                location.reload();
+              },
+              function () {
+                sessionStorage.removeItem(CLE);
+              }
+            );
+          },
+          true
+        );
+      })();
+    </script>
     <title>kinipaw</title>
     <!-- The `react-native-web` recommended style reset: https://necolas.github.io/react-native-web/docs/setup/#root-element -->
     <style id="expo-reset">
@@ -30,6 +60,6 @@
     <noscript> You need to enable JavaScript to run this app. </noscript>
     <!-- The root element for your Expo app. -->
     <div id="root"></div>
-  <script src="/kinipaw-demo/_expo/static/js/web/__expo-metro-runtime-ed4c1cfa6193d76fc294130e42bd1916.js?v=e07401d07019aeeb531bac1f380cbc80e890c0de" defer></script><script src="/kinipaw-demo/_expo/static/js/web/__common-d6851f59e523ad0b7fc70c226df258d0.js?v=e07401d07019aeeb531bac1f380cbc80e890c0de" defer></script><script src="/kinipaw-demo/_expo/static/js/web/entry-2f674f2d818e66fc2a0b1c89a40b85e7.js?v=e07401d07019aeeb531bac1f380cbc80e890c0de" defer></script>
+  <script src="/kinipaw-demo/_expo/static/js/web/__expo-metro-runtime-ed4c1cfa6193d76fc294130e42bd1916.js?v=d2167c76c89ad93f483e8f950fa6504a8b1fb766" defer></script><script src="/kinipaw-demo/_expo/static/js/web/__common-37d7d1a7b637b69fba1ed69a2cf2b926.js?v=d2167c76c89ad93f483e8f950fa6504a8b1fb766" defer></script><script src="/kinipaw-demo/_expo/static/js/web/entry-c67a6bb7868b162bb43ff23f778081b0.js?v=d2167c76c89ad93f483e8f950fa6504a8b1fb766" defer></script>
 </body>
 </html>
